@@ -77,8 +77,8 @@ FAIL - terraform/bad/main.tf - main - Storage bucket "records" does not have ser
 
 The first two runs passed:
 
-- [Pull request run](https://github.com/kathydelgesso-png/policy-as-code/actions/runs/46983238115)
-- [Push run](https://github.com/kathydelgesso-png/policy-as-code/actions/runs/46983213659)
+- [Pull request run](https://github.com/kathydelgesso/policy-as-code/actions/runs/46983238115)
+- [Push run](https://github.com/kathydelgesso/policy-as-code/actions/runs/46983213659)
 
 Open either log. The good sample passes, and the bad sample prints the three failures above.
 
