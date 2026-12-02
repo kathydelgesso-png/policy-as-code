@@ -75,6 +75,13 @@ FAIL - terraform/bad/main.tf - main - Storage bucket "records" does not have ser
 
 `.github/workflows/policy.yml` runs on every pull request and every push. It installs OPA and Conftest, runs `opa test`, checks that `terraform/good` passes, and checks that `terraform/bad` fails with exit code 1 and the three messages above. That failure is expected, so the job stays green. The workflow uses no secrets.
 
+The first two runs passed:
+
+- [Pull request run](https://github.com/kathydelgesso-png/policy-as-code/actions/runs/46983238115)
+- [Push run](https://github.com/kathydelgesso-png/policy-as-code/actions/runs/46983213659)
+
+Open either log. The good sample passes, and the bad sample prints the three failures above.
+
 ## Out of scope
 
 - A real cloud account
