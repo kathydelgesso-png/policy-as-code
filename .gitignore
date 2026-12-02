@@ -1,0 +1,13 @@
+# Terraform local state and working files. Conftest only reads the samples.
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+.DS_Store
